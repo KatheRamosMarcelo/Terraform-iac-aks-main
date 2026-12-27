@@ -18,18 +18,18 @@ variable "resource_group_name" {
 variable "storage_account_name" {
   description = "The name of the Azure Storage Account"
   type        = string
-  default     = "storageaccountfmr"
+  default     = "staks5531kath"
 }
 
 variable "container_name" {
   description = "The name of the container in the Azure Storage Account"
   type        = string
-  default     = "containerpvb"
+  default     = "containerkrmaks5531"
 }
 variable "aks_cluster_name" {
   description = "The name of the AKS cluster"
   type        = string
-  default     = "akspvb"
+  default     = "aks-krm-5531"
 }
 
 variable "node_vm_size" {
@@ -65,5 +65,5 @@ variable "dns_service_ip" {
 variable "acr_name" {
   description = "The name of the Azure Container Registry"
   type        = string
-  default     = "acrpvb"
+  default     = "acrkrm5531"
 }
