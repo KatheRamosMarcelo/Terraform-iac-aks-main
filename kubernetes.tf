@@ -1,8 +1,8 @@
 resource "azurerm_kubernetes_cluster" "aks_cluster" {
-  name                      = var.cluster_name
+  name                      = var.aks_cluster_name
   location                  = azurerm_resource_group.rg.location
   resource_group_name       = azurerm_resource_group.rg.name
-  dns_prefix                = var.cluster_name
+  dns_prefix                = var.aks_cluster_name
   oidc_issuer_enabled       = true
   workload_identity_enabled = true
   default_node_pool {
